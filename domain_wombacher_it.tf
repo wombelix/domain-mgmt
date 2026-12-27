@@ -15,9 +15,11 @@ module "wombacher_it" {
     "ns3.wombacher.it"
   ]
   contacts_registrant = "787984"
-  contacts_admin      = "518"
-  contacts_tech       = "518"
-  contacts_billing    = "0"
-  soa_mail            = "hostmaster@wombacher.it"
-  caa_iodef_mailto    = "team@wombacher.it"
+  # .it domain doesn't seem to have admin, tech and billing contact anymore
+  # set to 0 to avoid constant changes on apply
+  contacts_admin   = "0"
+  contacts_tech    = "0"
+  contacts_billing = "0"
+  soa_mail         = "hostmaster@wombacher.it"
+  caa_iodef_mailto = "team@wombacher.it"
 }
