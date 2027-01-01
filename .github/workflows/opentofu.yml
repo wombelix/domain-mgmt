@@ -28,13 +28,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Load secrets from SSM
-        uses: wombelix/build-helper-scripts/.github/actions/load-ssm-secrets@main
+        uses: wombelix/build-helper-scripts/.github/actions/load-ssm-secrets@6374cc7e05ddc4781d993c3bb0fb84b40030c76f # v0.1.0
 
       - name: Setup OpenTofu
-        uses: opentofu/setup-opentofu@v1
+        uses: opentofu/setup-opentofu@a1320f892987e89d278cc92dc5adc984fb93aca4 # v2.0.2
         with:
           tofu_version: ${{ env.TOFU_VERSION }}
           tofu_wrapper: false
